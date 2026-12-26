@@ -1,0 +1,69 @@
+/* Theme 2: Espresso & Champagne Gold */
+
+html[data-theme="espresso"][data-mode="dark"] {
+  --background: #1a1715;
+  --background-secondary: #211d1a;
+  --surface: #28231f;
+  --surface-elevated: #332b25;
+  --foreground: #f7f1e8;
+  --foreground-muted: #beb1a2;
+  --accent: #dfc49b;
+  --accent-hover: #eed5ae;
+  --accent-foreground: #241c15;
+  --accent-subtle: rgba(223, 196, 155, 0.12);
+  --accent-glow: rgba(223, 196, 155, 0.18);
+  --border: #443a31;
+  --border-subtle: rgba(247, 241, 232, 0.08);
+  --ring: #dfc49b;
+  --shadow-color: rgba(0, 0, 0, 0.48);
+  --gradient-start: #241f1b;
+  --gradient-end: #1a1715;
+  --chart-primary: #dfc49b;
+  --chart-secondary: #98b4a0;
+  --chart-tertiary: #a6907b;
+  --chart-quaternary: #6e5f50;
+  --chart-grid: rgba(247, 241, 232, 0.08);
+  --success: #70c994;
+  --success-subtle: rgba(112, 201, 148, 0.14);
+  --warning: #e8b35a;
+  --warning-subtle: rgba(232, 179, 90, 0.14);
+  --error: #e67c73;
+  --error-subtle: rgba(230, 124, 115, 0.14);
+  --info: #8db9d8;
+  --info-subtle: rgba(141, 185, 216, 0.14);
+  color-scheme: dark;
+}
+
+html[data-theme="espresso"][data-mode="light"] {
+  --background: #faf6ef;
+  --background-secondary: #efe8dd;
+  --surface: #ffffff;
+  --surface-elevated: #f5efe5;
+  --foreground: #2a231c;
+  --foreground-muted: #786b5e;
+  --accent: #5c3d1e;
+  --accent-hover: #442c15;
+  --accent-foreground: #ffffff;
+  --accent-subtle: rgba(92, 61, 30, 0.09);
+  --accent-glow: rgba(92, 61, 30, 0.14);
+  --border: #dfd6c8;
+  --border-subtle: rgba(42, 35, 28, 0.07);
+  --ring: #5c3d1e;
+  --shadow-color: rgba(42, 35, 28, 0.08);
+  --gradient-start: #efe8dd;
+  --gradient-end: #faf6ef;
+  --chart-primary: #5c3d1e;
+  --chart-secondary: #3f765a;
+  --chart-tertiary: #a58f74;
+  --chart-quaternary: #c2b29c;
+  --chart-grid: rgba(42, 35, 28, 0.09);
+  --success: #1d7548;
+  --success-subtle: rgba(29, 117, 72, 0.1);
+  --warning: #9a6008;
+  --warning-subtle: rgba(154, 96, 8, 0.1);
+  --error: #ad342b;
+  --error-subtle: rgba(173, 52, 43, 0.1);
+  --info: #28628a;
+  --info-subtle: rgba(40, 98, 138, 0.1);
+  color-scheme: light;
+}

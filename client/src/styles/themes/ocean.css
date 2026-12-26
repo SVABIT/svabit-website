@@ -1,0 +1,69 @@
+/* Theme 3: Deep Ocean & Arctic Blue */
+
+html[data-theme="ocean"][data-mode="dark"] {
+  --background: #101d27;
+  --background-secondary: #142532;
+  --surface: #1a2c3b;
+  --surface-elevated: #233b4c;
+  --foreground: #f0f8fc;
+  --foreground-muted: #a0b9c9;
+  --accent: #91cfef;
+  --accent-hover: #b1dff6;
+  --accent-foreground: #102532;
+  --accent-subtle: rgba(145, 207, 239, 0.13);
+  --accent-glow: rgba(145, 207, 239, 0.2);
+  --border: #314b5c;
+  --border-subtle: rgba(240, 248, 252, 0.08);
+  --ring: #91cfef;
+  --shadow-color: rgba(4, 12, 18, 0.5);
+  --gradient-start: #142532;
+  --gradient-end: #101d27;
+  --chart-primary: #91cfef;
+  --chart-secondary: #68cfb1;
+  --chart-tertiary: #84a5bb;
+  --chart-quaternary: #4d6b7f;
+  --chart-grid: rgba(240, 248, 252, 0.08);
+  --success: #5fd1a3;
+  --success-subtle: rgba(95, 209, 163, 0.14);
+  --warning: #efc062;
+  --warning-subtle: rgba(239, 192, 98, 0.14);
+  --error: #f07b7b;
+  --error-subtle: rgba(240, 123, 123, 0.14);
+  --info: #91cfef;
+  --info-subtle: rgba(145, 207, 239, 0.14);
+  color-scheme: dark;
+}
+
+html[data-theme="ocean"][data-mode="light"] {
+  --background: #f0f7fa;
+  --background-secondary: #dfedf3;
+  --surface: #ffffff;
+  --surface-elevated: #e8f2f7;
+  --foreground: #152b3a;
+  --foreground-muted: #536d7c;
+  --accent: #123e5e;
+  --accent-hover: #0c2c44;
+  --accent-foreground: #ffffff;
+  --accent-subtle: rgba(18, 62, 94, 0.09);
+  --accent-glow: rgba(18, 62, 94, 0.14);
+  --border: #cadbe6;
+  --border-subtle: rgba(21, 43, 58, 0.07);
+  --ring: #123e5e;
+  --shadow-color: rgba(21, 43, 58, 0.08);
+  --gradient-start: #dfedf3;
+  --gradient-end: #f0f7fa;
+  --chart-primary: #123e5e;
+  --chart-secondary: #1e7f6b;
+  --chart-tertiary: #6d8a9c;
+  --chart-quaternary: #a4bcc9;
+  --chart-grid: rgba(21, 43, 58, 0.09);
+  --success: #167554;
+  --success-subtle: rgba(22, 117, 84, 0.1);
+  --warning: #946205;
+  --warning-subtle: rgba(148, 98, 5, 0.1);
+  --error: #b33333;
+  --error-subtle: rgba(179, 51, 51, 0.1);
+  --info: #23698e;
+  --info-subtle: rgba(35, 105, 142, 0.1);
+  color-scheme: light;
+}

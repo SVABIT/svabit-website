@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "./themes/carbon.css";
+@import "./themes/espresso.css";
+@import "./themes/ocean.css";
+@import "./themes/indigo.css";
+@import "./theme-tokens.css";

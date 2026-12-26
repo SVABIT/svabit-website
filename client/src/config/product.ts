@@ -1,0 +1,65 @@
+export const PRODUCT_CONFIG = {
+  name: "SVABIT's Marketing Automation Platform",
+  shortName: "The Platform",
+  headline: "Less manual work. More marketing impact.",
+  supportingDescription:
+    "An intelligent marketing automation platform designed to help agencies streamline operations, manage campaigns, and scale with confidence.",
+  alternativeMessages: [
+    "Your agency. One intelligent workspace.",
+    "Built for marketers. Engineered for scale.",
+    "Automate the routine. Focus on the strategy.",
+    "More clients. Less complexity.",
+    "Marketing expertise meets intelligent automation.",
+    "The future of agency operations is connected.",
+    "Intelligence across your entire marketing workflow.",
+  ],
+  stageLabel: "In Active Discovery & Development",
+  demoDisclaimer: "Interactive product concept — illustrative data.",
+  lifecycle: [
+    "Connect",
+    "Understand",
+    "Plan",
+    "Execute",
+    "Monitor",
+    "Optimize",
+    "Report",
+  ],
+  plannedPlatforms: [
+    {
+      id: "google-ads",
+      name: "Google Ads",
+      category: "Paid Search & Shopping",
+      status: "Initial Research Direction",
+    },
+    {
+      id: "meta-ads",
+      name: "Meta Ads",
+      category: "Paid Social",
+      status: "Under Evaluation",
+    },
+    {
+      id: "google-analytics",
+      name: "Google Analytics",
+      category: "Web Analytics",
+      status: "Planned Exploration",
+    },
+    {
+      id: "search-console",
+      name: "Google Search Console",
+      category: "Organic Search",
+      status: "Planned Exploration",
+    },
+    {
+      id: "linkedin-ads",
+      name: "LinkedIn Ads",
+      category: "B2B Paid Social",
+      status: "Future Consideration",
+    },
+    {
+      id: "reporting-connectors",
+      name: "CRM & Data Sources",
+      category: "Ecosystem Connectors",
+      status: "Future Consideration",
+    },
+  ],
+} as const;
