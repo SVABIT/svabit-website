@@ -5,7 +5,6 @@ import Link from "next/link";
 import { X } from "lucide-react";
 import { NAV_LINKS } from "@/config/navigation";
 import { BrandMark } from "@/components/ui/BrandMark";
-import { ThemeSelector } from "@/components/theme/ThemeSelector";
 import { AppearanceToggle } from "@/components/theme/AppearanceToggle";
 import { ButtonLink } from "@/components/ui/Button";
 
@@ -97,15 +96,14 @@ export function MobileNavigation({
 
           <div className="border-t border-border pt-5 space-y-3">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-foreground-muted">
-              Theme &amp; Appearance
+              Appearance
             </p>
-            <ThemeSelector compact />
             <AppearanceToggle showLabel />
           </div>
         </div>
 
         <div className="border-t border-border p-5">
-          <ButtonLink href="/contact" onClick={onClose} className="w-full" size="lg">
+          <ButtonLink href="/#contact" onClick={onClose} className="w-full" size="lg">
             Let&apos;s Talk
           </ButtonLink>
         </div>

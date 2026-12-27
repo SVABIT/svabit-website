@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: "/contact",
+        destination: "/#contact",
+        permanent: false,
+      },
+      {
         source: "/early-access",
         destination: "/products/digital-marketing/early-access",
         permanent: false,

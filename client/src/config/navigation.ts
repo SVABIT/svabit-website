@@ -43,13 +43,13 @@ export const NAV_LINKS: NavLink[] = [
       {
         title: "CommuniQ",
         href: "/products/communiq",
-        description: "AI-assisted communication practice and assessment project.",
+        description: "AI-powered spoken communication practice and assessment platform.",
         iconName: "Mic",
       },
       {
         title: "All Products",
         href: "/products",
-        description: "Explore the full SVABiT product ecosystem.",
+        description: "Explore the full SVABiT product portfolio.",
         iconName: "Grid",
       },
     ],
@@ -60,14 +60,9 @@ export const NAV_LINKS: NavLink[] = [
     href: "/about",
   },
   {
-    id: "team",
-    label: "Our Team",
-    href: "/#founders",
-  },
-  {
     id: "contact",
     label: "Contact",
-    href: "/contact",
+    href: "/#contact",
   },
 ];
 
@@ -75,9 +70,9 @@ export const FOOTER_COLUMNS = [
   {
     heading: "Company",
     links: [
+      { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
-      { label: "Our Founders", href: "/#founders" },
-      { label: "Contact", href: "/contact" },
+      { label: "Products", href: "/products" },
     ],
   },
   {
@@ -88,17 +83,14 @@ export const FOOTER_COLUMNS = [
     ],
   },
   {
-    heading: "Explore",
-    links: [
-      { label: "Our Approach", href: "/#how-we-build" },
-      { label: "Products", href: "/products" },
-    ],
+    heading: "Contact",
+    links: [{ label: "Contact SVABiT", href: "/#contact" }],
   },
   {
     heading: "Legal",
     links: [
-      { label: "Privacy Policy", href: "/privacy" },
-      { label: "Terms & Conditions", href: "/terms" },
+      { label: "Privacy", href: "/privacy" },
+      { label: "Terms", href: "/terms" },
     ],
   },
 ] as const;

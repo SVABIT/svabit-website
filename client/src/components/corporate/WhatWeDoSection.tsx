@@ -1,69 +1,73 @@
 import React from "react";
-import { Code2, Cpu, Database, Workflow } from "lucide-react";
 import { Reveal } from "@/components/animations/Reveal";
 
 const CAPABILITIES = [
   {
+    num: "01",
     title: "Software Product Development",
-    description: "Building scalable and practical software products.",
-    icon: Code2,
+    description: "Building scalable, practical software products that address real-world needs.",
   },
   {
+    num: "02",
     title: "AI & Intelligent Automation",
-    description: "Applying AI and automation to reduce repetitive work and improve processes.",
-    icon: Cpu,
+    description:
+      "Applying artificial intelligence and automation to simplify repetitive work and improve processes.",
   },
   {
+    num: "03",
     title: "Business Workflow Solutions",
-    description: "Simplifying complex business operations through technology.",
-    icon: Workflow,
+    description:
+      "Transforming complex business operations into streamlined digital workflows.",
   },
   {
+    num: "04",
     title: "Data & Digital Experiences",
     description:
-      "Creating applications that turn information into useful insights and better experiences.",
-    icon: Database,
+      "Building applications and interfaces that turn information into useful insights and better user experiences.",
   },
 ];
 
 export function WhatWeDoSection() {
   return (
-    <section className="border-b border-border bg-background-secondary py-16 sm:py-20">
+    <section className="border-b border-border bg-background-secondary py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal>
-          <div className="max-w-2xl space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-              What We Do
-            </p>
-            <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Technology Built Around Real Problems.
-            </h2>
-            <p className="text-base text-foreground-muted">
-              We believe great software begins with understanding the problem, not choosing
-              the technology.
-            </p>
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <Reveal>
+              <div className="space-y-3 lg:sticky lg:top-24">
+                <p className="text-xs font-semibold uppercase tracking-wider text-accent">
+                  What We Do
+                </p>
+                <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                  Technology Built Around Real Problems.
+                </h2>
+                <p className="text-base leading-relaxed text-foreground-muted">
+                  We believe great software begins with understanding the problem, not
+                  choosing the technology.
+                </p>
+              </div>
+            </Reveal>
           </div>
-        </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {CAPABILITIES.map((item, idx) => {
-            const Icon = item.icon;
-            return (
-              <Reveal key={item.title} delay={idx * 0.05}>
-                <div className="flex h-full flex-col rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-accent/40">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-accent/30 bg-accent-subtle text-accent">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
+          <div className="lg:col-span-7 divide-y divide-border border-y border-border">
+            {CAPABILITIES.map((item, idx) => (
+              <Reveal key={item.num} delay={idx * 0.05}>
+                <div className="flex flex-col gap-2 py-6 sm:flex-row sm:items-start sm:gap-6">
+                  <span className="font-display text-sm font-bold text-accent sm:w-10 sm:shrink-0">
+                    {item.num}
                   </span>
-                  <h3 className="mt-5 font-display text-lg font-semibold text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground-muted">
-                    {item.description}
-                  </p>
+                  <div>
+                    <h3 className="font-display text-lg font-semibold text-foreground">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-foreground-muted">
+                      {item.description}
+                    </p>
+                  </div>
                 </div>
               </Reveal>
-            );
-          })}
+            ))}
+          </div>
         </div>
       </div>
     </section>

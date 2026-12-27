@@ -21,7 +21,6 @@ import {
 } from "lucide-react";
 import { NAV_LINKS, NavItem } from "@/config/navigation";
 import { BrandMark } from "@/components/ui/BrandMark";
-import { ThemeSelector } from "@/components/theme/ThemeSelector";
 import { AppearanceToggle } from "@/components/theme/AppearanceToggle";
 import { ButtonLink } from "@/components/ui/Button";
 import { MobileNavigation } from "./MobileNavigation";
@@ -182,9 +181,8 @@ export function Navbar() {
           </nav>
 
           <div className="hidden lg:flex items-center gap-2">
-            <ThemeSelector />
             <AppearanceToggle />
-            <ButtonLink href="/contact" size="sm" className="ml-1">
+            <ButtonLink href="/#contact" size="sm" className="ml-1">
               Let&apos;s Talk
             </ButtonLink>
           </div>

@@ -30,6 +30,11 @@ export const COMPANY_FAQS: CompanyFAQItem[] = [
       "No. SVABiT is a software and technology company. We build software for digital marketing agencies and marketing teams—we do not operate as a marketing agency ourselves.",
   },
   {
+    question: "Who are the founders?",
+    answer:
+      "SVABiT is led by four co-founders: Sukhbir Singh Goklani, Vedant Gawali, Aditya Agrahari, and Bhumik Gianani.",
+  },
+  {
     question: "How can I collaborate with SVABiT?",
     answer:
       "You can reach out through our Contact page to discuss product feedback, early-access discovery, partnerships, or a business challenge worth solving.",
