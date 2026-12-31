@@ -17,11 +17,11 @@ export function CorporateContactSection() {
                 Contact SVABiT
               </p>
               <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Have a Problem Worth Solving?
+                Let&apos;s Build Something Meaningful.
               </h2>
               <p className="mt-3 text-base leading-relaxed text-foreground-muted">
-                Whether you want to explore our products, discuss a collaboration or share
-                a business challenge, we would love to hear from you.
+                Have a challenge worth solving? Let&apos;s explore what technology can do
+                for you.
               </p>
             </Reveal>
 

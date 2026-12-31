@@ -53,6 +53,15 @@ export function Footer() {
             Product concepts and dashboard figures on this site are illustrative.
           </p>
         </div>
+
+        <div
+          aria-hidden="true"
+          className="mt-10 select-none overflow-hidden text-center"
+        >
+          <p className="font-display text-[clamp(4rem,16vw,12rem)] font-bold leading-none tracking-[0.08em] text-foreground/[0.04]">
+            SVAB<span className="text-accent/15">I</span>T
+          </p>
+        </div>
       </div>
     </footer>
   );

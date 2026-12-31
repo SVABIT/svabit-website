@@ -6,8 +6,8 @@ import { CommuniQProblemSolution } from "@/components/communiq/CommuniQProblemSo
 import { CommuniQHowItWorks } from "@/components/communiq/CommuniQHowItWorks";
 import { CommuniQFeatures } from "@/components/communiq/CommuniQFeatures";
 import { CommuniQAssessment } from "@/components/communiq/CommuniQAssessment";
+import { CommuniQPatentSection } from "@/components/communiq/CommuniQPatentSection";
 import { CommuniQLearning } from "@/components/communiq/CommuniQLearning";
-import { CommuniQTechnology } from "@/components/communiq/CommuniQTechnology";
 import { CommuniQShowcase } from "@/components/communiq/CommuniQShowcase";
 import { CommuniQUseCases } from "@/components/communiq/CommuniQUseCases";
 import { CommuniQResearchRoadmap } from "@/components/communiq/CommuniQResearchRoadmap";
@@ -29,8 +29,8 @@ export default function CommuniQPage() {
       <CommuniQHowItWorks />
       <CommuniQFeatures />
       <CommuniQAssessment />
+      <CommuniQPatentSection />
       <CommuniQLearning />
-      <CommuniQTechnology />
       <CommuniQShowcase />
       <CommuniQUseCases />
       <CommuniQResearchRoadmap />

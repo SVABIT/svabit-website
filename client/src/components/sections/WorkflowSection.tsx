@@ -13,6 +13,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { WORKFLOW_STAGES, WorkflowStage } from "@/data/features";
+import { HeroOpsDiagram } from "@/components/illustrations/HeroOpsDiagram";
 import { Reveal } from "@/components/animations/Reveal";
 import { cn } from "@/lib/utils/cn";
 
@@ -206,6 +207,10 @@ export function WorkflowSection() {
               </motion.div>
             </AnimatePresence>
           </div>
+        </div>
+
+        <div className="mt-16">
+          <HeroOpsDiagram />
         </div>
       </div>
     </section>
